@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "steel-demand-forecasting"
+version = "0.1.0"
+description = "Excel-based demand forecasting for steel service centres"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.1,<3.0", "numpy>=1.26,<3.0", "openpyxl>=3.1,<4.0"]
+
+[project.scripts]
+steel-demand-forecast = "steel_forecast.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["steel_forecast*"]
